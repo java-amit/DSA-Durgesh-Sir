@@ -2,6 +2,7 @@ package week1;
 
 public class Complexity_2 {
 	
+	
 	//time complexity:  O(n)  linear 
 	static void linearTime() {
 		int array[] = {1,2,3,4,5};
